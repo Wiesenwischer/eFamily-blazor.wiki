@@ -1,4 +1,4 @@
-## Welcome to the eFamily-blazor wiki!
+**Welcome to the eFamily-blazor wiki!**
 
 With eFamily we wanna create a portal solution to support some daily tasks most families have to do. 
 We have choosen an microservice architecture style for this project.
