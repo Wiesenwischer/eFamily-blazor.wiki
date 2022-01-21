@@ -19,13 +19,12 @@ With the AuthorizeView component it is easy to selectively display UI content de
 When the user isn't authorized some common information about eFamily is displayed and a login button is provided to login to the application.  
 Once the user is authorized a all features of eFamily are available to the user depending on the role of the current user logged in.
 
-To add the AuthorizeView component:
-- Add a package reference for Microsoft.AspNetCore.Components.Authorization to the app's project file
-- Add the Microsoft.AspNetCore.Components.Authorization namespace to the app's _Imports.razor file
+To add the [AuthorizeView](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.components.authorization.authorizeview?view=aspnetcore-6.0) component:
+- Add a package reference for `Microsoft.AspNetCore.Components.Authorization` to the app's project file
+- Add the `Microsoft.AspNetCore.Components.Authorization namespace` to the app's `_Imports.razor` file
 ```razor
 @using Microsoft.AspNetCore.Components.Authorization
 ```
-- Add the AuthorizeView component to the MainLayout.razor page
+- Add the `AuthorizeView component` to the `MainLayout.razor` page  
+//TODO: continue doc  
 
-
-Not documented yet.
