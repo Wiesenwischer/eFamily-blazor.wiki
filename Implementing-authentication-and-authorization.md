@@ -21,10 +21,10 @@ Once the user is authorized a all features of eFamily are available to the user 
 
 To add the [AuthorizeView](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.components.authorization.authorizeview?view=aspnetcore-6.0) component:
 - Add a package reference for `Microsoft.AspNetCore.Components.Authorization` to the app's project file
-- Add the `Microsoft.AspNetCore.Components.Authorization namespace` to the app's `_Imports.razor` file
-```razor
-@using Microsoft.AspNetCore.Components.Authorization
-```
+- Add the `Microsoft.AspNetCore.Components.Authorization namespace` to the app's `_Imports.razor` file  
+  ```razor
+  @using Microsoft.AspNetCore.Components.Authorization
+  ```
 - Add the `AuthorizeView component` to the `MainLayout.razor` page  
-//TODO: continue doc  
+  1//TODO: continue doc  
 
